@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "プレイヤーが死亡したときに座標位置を表示します",
+    "name": "Death_Coord_Particle",
+    "uuid": "8bf7fb31-4c21-4b11-982d-87514da9063d",
+    "version": [
+      0,
+      0,
+      4
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      130
+    ]
+  },
+  "modules": [
+    {
+      "description": "",
+      "type": "resources",
+      "uuid": "c71e69fb-5ac9-4158-85e3-a0dc6ec2c2a5",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "format_version" : "1.8.0",
+  "animations" : {
+    "animation.death_coord": {
+      "animation_length": 86399.9,
+      "loop": true,
+      "particle_effects": {
+        "0.0": [
+          { "effect": "death_coord_x_neg" },
+          { "effect": "death_coord_x_100000" },
+          { "effect": "death_coord_x_10000" },
+          { "effect": "death_coord_x_1000" },
+          { "effect": "death_coord_x_100" },
+          { "effect": "death_coord_x_10" },
+          { "effect": "death_coord_x_1" },
+          { "effect": "death_coord_sep_1" },
+          { "effect": "death_coord_y_neg" },
+          { "effect": "death_coord_y_100" },
+          { "effect": "death_coord_y_10" },
+          { "effect": "death_coord_y_1" },
+          { "effect": "death_coord_sep_2" },
+          { "effect": "death_coord_z_neg" },
+          { "effect": "death_coord_z_100000" },
+          { "effect": "death_coord_z_10000" },
+          { "effect": "death_coord_z_1000" },
+          { "effect": "death_coord_z_100" },
+          { "effect": "death_coord_z_10" },
+          { "effect": "death_coord_z_1" }
+        ]
+      }
+    }
+  }
+}

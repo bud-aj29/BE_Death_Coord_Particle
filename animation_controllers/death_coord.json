@@ -1,0 +1,21 @@
+{
+  "format_version" : "1.10.0",
+  "animation_controllers" : {
+    "controller.animation.death_coord_control" : {
+      "initial_state" : "default",
+      "states" : {
+        "default" : {
+          "transitions" : [
+            { "show" : "query.is_local_player && !query.is_alive && query.is_on_screen && !query.is_in_ui" }
+          ]
+        },
+        "show" : {
+          "animations": [ "death_coord" ],
+          "transitions" : [
+            { "default" : "query.is_alive" }
+          ]
+        }
+      }
+    }
+  }
+}
